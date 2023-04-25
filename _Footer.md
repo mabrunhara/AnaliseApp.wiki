@@ -1,1 +1,1 @@
-_### Maria Clara e Mariana Greco - 3° Jogos ###_
+_Maria Clara e Mariana Greco - 3° Jogos_
