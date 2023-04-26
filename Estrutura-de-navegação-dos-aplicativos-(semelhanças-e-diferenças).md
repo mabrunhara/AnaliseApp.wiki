@@ -1,4 +1,3 @@
-# Estrutura de navegação dos aplicativos (semelhanças e diferenças) #
 
 ## Semelhanças: ##
 * Ambos aplicativos fornecem um calendário menstrual, apontando os períodos de ovulação e fértil, sintomas de TPM.
