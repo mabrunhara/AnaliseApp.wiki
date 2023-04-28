@@ -1,7 +1,4 @@
-Todos os aplicativos são organizados por abas.
-
-
-## **Apresentamos e buscamos identificar os tipos possíveis de cada elemento (de acordo com os elementos disponíveis no Android Studio)**
+**Apresentamos e buscamos identificar os tipos possíveis de cada elemento (de acordo com os elementos disponíveis no Android Studio)**
 
 ### **Informações do usuário (Flo)**
 **Questionário de duração do ciclo, sintomas recorrentes, e objetivos do usuário.**
