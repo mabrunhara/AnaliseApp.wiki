@@ -7,7 +7,7 @@
 * **Button:** Para criação dos botões de próximo, cadastro, etc;
 * **SeekBar:** Gráfico de progresso linear preenchido de acordo com as perguntas respondidas.
 
-### **Ciclo (Maya)**
+### **Ciclo (Maia)**
 **Tela principal com o calendário menstrual.**
 * **TextDate:** Para textos que registram a data de início e fim de cada sintoma ou ciclo;
 * **CalendarView:** Para criação do calendário anual;
