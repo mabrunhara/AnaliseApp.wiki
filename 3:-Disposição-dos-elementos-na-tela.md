@@ -20,3 +20,9 @@ Conteúdo: Diversos artigos médicos sobre diferentes temas relacionados a ferti
 * **Conhecimentos:** Mostra ao usuário diversos gráficos sobre seu ciclo e permite o gerenciamento e armazenamento de informações sobre sintomas, humor, relações sexuais, medicamentos e etc.
 * **Lembretes:** Permite que o usuário crie lembretes sobre seu ciclo, contraceptivos, dicas e lembretes personalizados. Os lembretes tem hora definida e chegam através de notificações ao usuário.
 * **Sobre si:** Informações sobre o perfil, conta, configurações, backup e etc.
+
+
+### **O calendário é a principal tela dos aplicativos**
+No geral, todos registram os dias do período em vermelho ou rosa, para indicar que houve fluxo.
+O período fértil (não fértil - pode estar fértil - fértil) é indicado cores diferentes (normalmente variando entre azul, verde e amarelo) para tornar a visualização do usuário mais prática.
+
