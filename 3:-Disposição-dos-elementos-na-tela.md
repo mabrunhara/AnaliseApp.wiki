@@ -22,7 +22,7 @@ Conteúdo: Diversos artigos médicos sobre diferentes temas relacionados a ferti
 * **Sobre si:** Informações sobre o perfil, conta, configurações, backup e etc.
 
 
-### **O calendário é a principal tela dos aplicativos**
-No geral, todos registram os dias do período em vermelho ou rosa, para indicar que houve fluxo.
+### **Calendário**
+O calendário é a principal tela dos aplicativos. No geral, todos registram os dias do período em vermelho ou rosa, para indicar que houve fluxo.
 O período fértil (não fértil - pode estar fértil - fértil) é indicado cores diferentes (normalmente variando entre azul, verde e amarelo) para tornar a visualização do usuário mais prática.
 
