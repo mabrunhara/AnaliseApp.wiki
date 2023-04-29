@@ -1,1 +1,1 @@
-_Maria Clara e Mariana Greco - 3° Jogos_
+_Maria Clara Amorim Brunhara e Mariana Greco Mantovani - 3° Jogos_
