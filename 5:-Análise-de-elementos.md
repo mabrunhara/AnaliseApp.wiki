@@ -21,5 +21,5 @@
 ### **Conteúdo (Clue)**
 **Tela com principais notícias e artigos sobre saúde**
 * **ScrollView:** Para rolagem dos artigos e conteúdos informativos;
-* **TextView:** Para adicionar links que redirecionam às pesquisas;
+* **TextView:** Para adicionar links que direcionam aos sites das pesquisas;
 * **ImageView:** Para adicionar imagens e ícones às notícias.
