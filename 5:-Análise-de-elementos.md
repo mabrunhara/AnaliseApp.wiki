@@ -18,7 +18,7 @@
 * **CheckBox:** Para marcar os sintomas do ciclo, humor, alterações de peso, qualidade do sono, relações sexuais e corrimentos.
 
 
-### **Conteúdo(Clue)**
+### **Conteúdo (Clue)**
 **Tela com principais notícias e artigos sobre saúde**
 * **ScrollView:** Para rolagem dos artigos e conteúdos informativos;
 * **TextView:** Para adicionar links que redirecionam às pesquisas;
